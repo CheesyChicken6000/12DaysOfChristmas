@@ -8,59 +8,19 @@ namespace TwelveDaysTask
         {
             string[] gifts = { "partridge in a pear tree", "turtle doves", "French hens", "calling birds", "gold rings", "geese a-laying", "swans a-swimming", "maids a-milking", "ladies dancing", "lords a-leaping", "pipers piping", "drummers drumming" };
             int day = 1;
-            Console.WriteLine($"On the {day}th day of Christmas my true love sent to me {day} {gifts[day - 1]}");
+            //Console.WriteLine($"On the {day}th day of Christmas my true love sent to me {day} {gifts[day - 1]}");
            
-           
-                for (day = 1; day >0; day--)
+      
+            for ( int i = 1; i <= 12; i++)
+            {
+                day = i;
+                Console.WriteLine(" ");
+                Console.WriteLine($"On the {day}th day of Christmas my true love sent to me");
+                for (int j = i; j > 0; j--)
                 {
-                Console.WriteLine($"On the {day}th day of Christmas my true love sent to me {day} {gifts[day - 1]}");
+                    Console.WriteLine($" {j} {gifts[j - 1]}");
                 }
-            for (day = 2; day > 0; day--)
-            {
-                Console.WriteLine($"On the {day}th day of Christmas my true love sent to me {day} {gifts[day - 1]}");
-            }
-            for (day = 3; day > 0; day--)
-            {
-                Console.WriteLine($"On the {day}th day of Christmas my true love sent to me {day} {gifts[day - 1]}");
-            }
-            for (day = 4; day > 0; day--)
-            {
-                Console.WriteLine($"On the {day}th day of Christmas my true love sent to me {day} {gifts[day - 1]}");
-            }
-            for (day = 5; day > 0; day--)
-            {
-                Console.WriteLine($"On the {day}th day of Christmas my true love sent to me {day} {gifts[day - 1]}");
-            }
-            for (day = 6; day > 0; day--)
-            {
-                Console.WriteLine($"On the {day}th day of Christmas my true love sent to me {day} {gifts[day - 1]}");
-            }
-            for (day = 7; day > 0; day--)
-            {
-                Console.WriteLine($"On the {day}th day of Christmas my true love sent to me {day} {gifts[day - 1]}");
-            }
-            for (day = 8; day > 0; day--)
-            {
-                Console.WriteLine($"On the {day}th day of Christmas my true love sent to me {day} {gifts[day - 1]}");
-            }
-            for (day = 9; day > 0; day--)
-            {
-                Console.WriteLine($"On the {day}th day of Christmas my true love sent to me {day} {gifts[day - 1]}");
-            }
-            for (day = 10; day > 0; day--)
-            {
-                Console.WriteLine($"On the {day}th day of Christmas my true love sent to me {day} {gifts[day - 1]}");
-            }
-            for (day = 11; day > 0; day--)
-            {
-                Console.WriteLine($"On the {day}th day of Christmas my true love sent to me {day} {gifts[day - 1]}");
-            }
-            for (day = 12; day > 0; day--)
-            {
-                Console.WriteLine($"On the {day}th day of Christmas my true love sent to me {day} {gifts[day - 1]}");
-            }
-
-
+            } 
 
             //For a given input n, output the gift given on that day
             //For a given input n, output all the gifts for a given day
